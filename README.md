@@ -1,2 +1,2 @@
 # Contract
-12341241
+Automated blockchain agreement
